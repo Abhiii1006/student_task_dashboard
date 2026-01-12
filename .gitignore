@@ -1,14 +1,29 @@
-# Node
-frontend/node_modules
-frontend/build
+# --------------------
+# Node / React
+# --------------------
+frontend/node_modules/
+frontend/build/
 
+# --------------------
 # Python / Django
+# --------------------
 backend/__pycache__/
 backend/*.pyc
 backend/db.sqlite3
+backend/migrations/*.pyc  # sometimes Django migration caches
 myenv/
 .env
 
-# OS files
+# --------------------
+# OS / IDE
+# --------------------
 .DS_Store
 Thumbs.db
+*.swp           # vim swap files
+.vscode/        # VS Code workspace settings
+
+# --------------------
+# Logs / temp files
+# --------------------
+*.log
+*.sqlite3-journal
